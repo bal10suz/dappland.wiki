@@ -1,0 +1,1 @@
+<a href="https://www.linkpicture.com/view.php?img=LPic6409fef68b6bd2025706318"><img src="https://www.linkpicture.com/q/fox1_320x320.jpg" type="image"></a>
